@@ -1,0 +1,50 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" rx="36" fill="url(#bg)"/>
+  <circle cx="180" cy="170" r="110" fill="#FFB8D0" fill-opacity="0.55"/>
+  <circle cx="1420" cy="190" r="150" fill="#A9E6FF" fill-opacity="0.55"/>
+  <circle cx="1280" cy="760" r="120" fill="#FFE29C" fill-opacity="0.5"/>
+  <circle cx="330" cy="760" r="84" fill="#FFF1F8" fill-opacity="0.9"/>
+  <rect x="880" y="145" width="470" height="620" rx="34" fill="#FFF9FC"/>
+  <rect x="905" y="175" width="420" height="560" rx="26" fill="url(#phone)"/>
+  <rect x="940" y="220" width="180" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.88"/>
+  <text x="970" y="248" fill="#5A3550" font-size="22" font-family="Arial, sans-serif" font-weight="700">格式整理</text>
+  <rect x="1160" y="220" width="120" height="42" rx="21" fill="#FFD6E4"/>
+  <text x="1188" y="248" fill="#B04876" font-size="22" font-family="Arial, sans-serif" font-weight="700">5★</text>
+  <rect x="940" y="290" width="345" height="245" rx="24" fill="#FFFFFF" fill-opacity="0.95"/>
+  <rect x="960" y="310" width="305" height="165" rx="20" fill="url(#imageCard)"/>
+  <text x="960" y="505" fill="#503245" font-size="28" font-family="Arial, sans-serif" font-weight="800">人物 / 风景 / 其他</text>
+  <rect x="940" y="560" width="150" height="42" rx="21" fill="#FFE3EE"/>
+  <text x="975" y="588" fill="#C14D7D" font-size="22" font-family="Arial, sans-serif" font-weight="700">JPG</text>
+  <rect x="1105" y="560" width="170" height="42" rx="21" fill="#DDF5FF"/>
+  <text x="1132" y="588" fill="#387AA0" font-size="22" font-family="Arial, sans-serif" font-weight="700">样本学习</text>
+  <text x="126" y="232" fill="#4E2D41" font-size="74" font-family="Arial, sans-serif" font-weight="800">次元相册</text>
+  <text x="126" y="308" fill="#6C5260" font-size="30" font-family="Arial, sans-serif" font-weight="600">Anime-style offline photo organizer</text>
+  <text x="126" y="372" fill="#6C5260" font-size="28" font-family="Arial, sans-serif">按格式整理 · 按内容整理 · 按星级展示 · 本地学习迭代</text>
+  <rect x="126" y="445" width="168" height="54" rx="27" fill="#FFD8E5"/>
+  <text x="166" y="480" fill="#A84772" font-size="26" font-family="Arial, sans-serif" font-weight="700">Flutter</text>
+  <rect x="310" y="445" width="178" height="54" rx="27" fill="#DFF5FF"/>
+  <text x="348" y="480" fill="#32789F" font-size="26" font-family="Arial, sans-serif" font-weight="700">SQLite</text>
+  <rect x="504" y="445" width="198" height="54" rx="27" fill="#FFF0C6"/>
+  <text x="543" y="480" fill="#B28622" font-size="26" font-family="Arial, sans-serif" font-weight="700">Riverpod</text>
+  <rect x="126" y="560" width="640" height="170" rx="28" fill="#FFFFFF" fill-opacity="0.68"/>
+  <text x="166" y="618" fill="#4E2D41" font-size="30" font-family="Arial, sans-serif" font-weight="700">What makes it interesting</text>
+  <text x="166" y="670" fill="#674D5A" font-size="24" font-family="Arial, sans-serif">• Local-first photo classification prototype</text>
+  <text x="166" y="708" fill="#674D5A" font-size="24" font-family="Arial, sans-serif">• Lightweight sample learning without cloud dependency</text>
+  <text x="166" y="746" fill="#674D5A" font-size="24" font-family="Arial, sans-serif">• Anime-inspired UI ready for GitHub showcase</text>
+  <defs>
+    <linearGradient id="bg" x1="80" y1="64" x2="1470" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1F7"/>
+      <stop offset="0.5" stop-color="#EAF7FF"/>
+      <stop offset="1" stop-color="#FFF6DA"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="930" y1="180" x2="1310" y2="730" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD7E7"/>
+      <stop offset="1" stop-color="#F4FBFF"/>
+    </linearGradient>
+    <linearGradient id="imageCard" x1="960" y1="310" x2="1230" y2="475" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF95BD"/>
+      <stop offset="0.46" stop-color="#86DAFF"/>
+      <stop offset="1" stop-color="#FFE28F"/>
+    </linearGradient>
+  </defs>
+</svg>
